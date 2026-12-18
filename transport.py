@@ -6,3 +6,10 @@ def select_transport(volume):
     elif volume <= 10:
         return "Cargo van"
     return "Truck"
+
+
+def estimate_trips(volume, capacity):
+    if volume <= 0 or capacity <= 0:
+        raise ValueError("Values must be positive")
+    import math
+    return math.ceil(volume / capacity)
