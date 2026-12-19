@@ -26,4 +26,4 @@ the length, width and height of each item.
 
 V = length × width × height
 
-Cargo volume is measured in cubic meters.
+Cargo volume is measured in cubic meters
