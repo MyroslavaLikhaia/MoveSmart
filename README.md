@@ -18,3 +18,10 @@ Git та GitHub.
 
 ## Статус проєкту
 Початковий етап розробки.
+
+## Cargo Volume Calculation
+
+The total cargo volume is calculated based on
+the length, width and height of each item.
+
+V = length × width × height
